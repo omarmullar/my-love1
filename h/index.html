@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+
+  <style>
+    body {
+      background: #ffb6d9;
+      font-family: "Cairo", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      width: 300px;
+      text-align: center;
+    }
+    input {
+      width: 90%;
+      padding: 10px;
+      margin-top: 15px;
+      border-radius: 8px;
+      border: 1px solid #aaa;
+    }
+    button {
+      margin-top: 20px;
+      background: #ff3b8e;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    p#error {
+      color: red;
+      margin-top: 10px;
+      display: none;
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="box">
+    <h2>🔒 Login</h2>
+    <input type="password" id="pass" placeholder="ادخل الباسورد">
+    <button onclick="login()">دخول</button>
+    <p id="error">الباسورد غلط ❌</p>
+  </div>
+
+  <script>
+    function login() {
+      let p = document.getElementById("pass").value;
+      if (p === "hanonty") {
+        window.location.href = "home.html";
+      } else {
+        document.getElementById("error").style.display = "block";
+      }
+    }
+  </script>
+
+</body>
+</html>
+
